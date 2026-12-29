@@ -1,0 +1,15 @@
+{
+  "name": "FieldIQ — Field-to-CAD tools",
+  "short_name": "FieldIQ",
+  "description": "Field checks, localization, stakeout, level notes, network adjustment, COGO and map export for survey crews. Works offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f8fc",
+  "theme_color": "#0e7490",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
